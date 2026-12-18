@@ -1,0 +1,8 @@
+Before submitting:
+1. Download the official Starter kit from your CareerSwami portal.
+2. Compare its bike_demand.csv and generate_data.py with this package; replace ours if different.
+3. Complete the six official workbook checkpoint worksheets using your actual run outputs.
+4. Run the code yourself and inspect all results.
+5. Add your own explanation and disclose AI assistance.
+6. Upload the folder to a shareable Drive/GitHub/Notion link and ensure reviewer access.
+7. Paste that link into the portal's "Link to your work" field and submit.
